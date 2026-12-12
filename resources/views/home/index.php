@@ -5,7 +5,7 @@ require dirname(__DIR__) . '/layouts/header.php';
 <header class="site-header sticky-top">
     <nav class="navbar navbar-expand-lg">
         <div class="container">
-            <a class="navbar-brand brand-mark" href="#top">AKAHALU<span>.</span></a>
+            <a class="navbar-brand brand-mark" href="#top">Alphadev<span>.</span></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -118,7 +118,7 @@ require dirname(__DIR__) . '/layouts/header.php';
         <div class="container">
             <div class="cta-panel">
                 <div class="section-kicker">04 / LET'S BUILD SOMETHING</div>
-                <div class="row align-items-end gy-4"><div class="col-lg-8"><h2>Have an idea?<br><span>Let's make it happen.</span></h2><p class="mb-0">Tell me what you're working on. Let's explore how technology can move it forward.</p></div><div class="col-lg-4 text-lg-end"><a class="btn btn-light btn-lg rounded-pill px-4" href="mailto:hello@akahalu.com">Start a conversation ↗</a></div></div>
+                <div class="row align-items-end gy-4"><div class="col-lg-8"><h2>Have an idea?<br><span>Let's make it happen.</span></h2><p class="mb-0">Tell me what you're working on. Let's explore how technology can move it forward.</p></div><div class="col-lg-4 text-lg-end"><a class="btn btn-light btn-lg rounded-pill px-4" href="mailto:cakahal@gmail.com">Start a conversation ↗</a></div></div>
             </div>
         </div>
     </section>
