@@ -1,0 +1,1 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found</title></head><body><main style="font-family:Arial,sans-serif;max-width:640px;margin:12vh auto;padding:24px"><h1>Page not found</h1><p>The page you're looking for doesn't exist.</p><a href="/">Return home</a></main></body></html>

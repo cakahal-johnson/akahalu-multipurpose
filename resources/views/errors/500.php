@@ -1,0 +1,1 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Something went wrong</title></head><body><main style="font-family:Arial,sans-serif;max-width:640px;margin:12vh auto;padding:24px"><h1>Something went wrong</h1><p>Please try again shortly.</p></main></body></html>
