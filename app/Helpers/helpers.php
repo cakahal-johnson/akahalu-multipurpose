@@ -36,7 +36,13 @@ function e(mixed $value): string
 
 function asset(string $path): string
 {
-    return rtrim((string) config('app.url'), '/') . '/assets/' . ltrim($path, '/');
+    $baseUrl = rtrim((string) config('app.url'), '/');
+    if ($baseUrl === '') {
+        $scheme = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http';
+        $host = $_SERVER['HTTP_HOST'] ?? 'localhost';
+        $baseUrl = $scheme . '://' . $host;
+    }
+    return $baseUrl . '/assets/' . ltrim($path, '/');
 }
 
 function csrf_token(): string

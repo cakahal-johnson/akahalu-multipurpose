@@ -1,7 +1,7 @@
 <footer class="site-footer">
     <div class="container py-4">
         <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
-            <a class="brand-mark" href="<?= e(config('app.url')) ?>">AKAHALU<span>.</span></a>
+            <a class="brand-mark" href="#top">AKAHALU<span>.</span></a>
             <p class="mb-0 small text-secondary">© <?= date('Y') ?> Akahalu. Built with purpose.</p>
             <a class="small text-decoration-none" href="#top">Back to top ↑</a>
         </div>
